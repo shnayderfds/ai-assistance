@@ -1,0 +1,2 @@
+# ai-assistance
+browser extension
